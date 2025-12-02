@@ -1,0 +1,8 @@
+pandas
+numpy
+yfinance
+backtrader
+matplotlib
+jupyterlab
+ipympl
+tabulate
